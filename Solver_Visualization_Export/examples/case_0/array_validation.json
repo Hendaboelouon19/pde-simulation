@@ -1,0 +1,57 @@
+{
+  "nodes": {
+    "bytes": 82240,
+    "shape": [
+      5140,
+      2
+    ],
+    "valid": true
+  },
+  "triangles": {
+    "bytes": 120108,
+    "shape": [
+      10009,
+      3
+    ],
+    "valid": true
+  },
+  "nodal_concentration": {
+    "bytes": 2816720,
+    "shape": [
+      137,
+      5140
+    ],
+    "valid": true
+  },
+  "grid_concentration": {
+    "bytes": 9820160,
+    "shape": [
+      137,
+      160,
+      112
+    ],
+    "valid": true
+  },
+  "grid_inside_mask": {
+    "bytes": 17920,
+    "shape": [
+      160,
+      112
+    ],
+    "valid": true
+  },
+  "mass_weights": {
+    "bytes": 41120,
+    "shape": [
+      5140
+    ],
+    "valid": true
+  },
+  "target_weights": {
+    "bytes": 41120,
+    "shape": [
+      5140
+    ],
+    "valid": true
+  }
+}

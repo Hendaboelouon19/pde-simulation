@@ -1,0 +1,4 @@
+api_jobs.sqlite3
+results/
+__pycache__/
+*.py[cod]

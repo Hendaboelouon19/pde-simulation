@@ -1,0 +1,18 @@
+{
+  "exposure_dataset.csv": {
+    "sha256": "ee759d181eb79aafa9d85c345d19e7cde43f49d31c0eb7b744e3a0273d9be5cb",
+    "unchanged_from_upload": true
+  },
+  "exposure_curves.npz": {
+    "sha256": "e36400554395c5377451b0622824d764372215128dbd2f2aa9e0033b41799930",
+    "unchanged_from_upload": true
+  },
+  "dataset_metadata.json": {
+    "sha256": "f014e647682364d3c3332c9cc5e0b4237fbbcb3924f633cd5a336f402f48b172",
+    "unchanged_from_upload": true
+  },
+  "refinement_study.csv": {
+    "sha256": "64a897685eb38384c0defa1251c5f58adf0ee1a36eea11a5fcc5d7f1bd372ee2",
+    "unchanged_from_upload": true
+  }
+}

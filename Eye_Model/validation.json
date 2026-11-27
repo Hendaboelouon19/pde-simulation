@@ -1,0 +1,11 @@
+{
+  "glb_version": 2,
+  "bytes": 4904180,
+  "nodes": 220,
+  "meshes": 212,
+  "required_named_objects": "verified",
+  "cutaway_wedges": "zero scale verified",
+  "vitreous_proxy_surface": "closed after welding UV seam/poles",
+  "vitreous_triangles": 7520,
+  "scope": "structural checks only; not clinical anatomical validation"
+}

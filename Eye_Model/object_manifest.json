@@ -1,0 +1,1369 @@
+{
+  "units": "meters",
+  "blender_axis": "+Z anterior",
+  "gltf_axis": "+Y anterior; Blender Y maps to glTF -Z",
+  "objects": [
+    {
+      "name": "Anatomy",
+      "type": "EMPTY",
+      "parent": "EyeModel",
+      "extras": {}
+    },
+    {
+      "name": "AnteriorExitOverlay",
+      "type": "MESH",
+      "parent": "Simulation",
+      "extras": {}
+    },
+    {
+      "name": "Artery_arcade_-1_-1",
+      "type": "MESH",
+      "parent": "RetinalVessels",
+      "extras": {}
+    },
+    {
+      "name": "Artery_arcade_-1_1",
+      "type": "MESH",
+      "parent": "RetinalVessels",
+      "extras": {}
+    },
+    {
+      "name": "Artery_arcade_1_-1",
+      "type": "MESH",
+      "parent": "RetinalVessels",
+      "extras": {}
+    },
+    {
+      "name": "Artery_arcade_1_1",
+      "type": "MESH",
+      "parent": "RetinalVessels",
+      "extras": {}
+    },
+    {
+      "name": "Artery_branch_-1_-1_0.35",
+      "type": "MESH",
+      "parent": "RetinalVessels",
+      "extras": {}
+    },
+    {
+      "name": "Artery_branch_-1_-1_0.58",
+      "type": "MESH",
+      "parent": "RetinalVessels",
+      "extras": {}
+    },
+    {
+      "name": "Artery_branch_-1_-1_0.76",
+      "type": "MESH",
+      "parent": "RetinalVessels",
+      "extras": {}
+    },
+    {
+      "name": "Artery_branch_-1_1_0.35",
+      "type": "MESH",
+      "parent": "RetinalVessels",
+      "extras": {}
+    },
+    {
+      "name": "Artery_branch_-1_1_0.58",
+      "type": "MESH",
+      "parent": "RetinalVessels",
+      "extras": {}
+    },
+    {
+      "name": "Artery_branch_-1_1_0.76",
+      "type": "MESH",
+      "parent": "RetinalVessels",
+      "extras": {}
+    },
+    {
+      "name": "Artery_branch_1_-1_0.35",
+      "type": "MESH",
+      "parent": "RetinalVessels",
+      "extras": {}
+    },
+    {
+      "name": "Artery_branch_1_-1_0.58",
+      "type": "MESH",
+      "parent": "RetinalVessels",
+      "extras": {}
+    },
+    {
+      "name": "Artery_branch_1_-1_0.76",
+      "type": "MESH",
+      "parent": "RetinalVessels",
+      "extras": {}
+    },
+    {
+      "name": "Artery_branch_1_1_0.35",
+      "type": "MESH",
+      "parent": "RetinalVessels",
+      "extras": {}
+    },
+    {
+      "name": "Artery_branch_1_1_0.58",
+      "type": "MESH",
+      "parent": "RetinalVessels",
+      "extras": {}
+    },
+    {
+      "name": "Choroid",
+      "type": "EMPTY",
+      "parent": "Anatomy",
+      "extras": {
+        "role": "anatomy",
+        "illustrative_nominal_thickness_mm": 0.2
+      }
+    },
+    {
+      "name": "Choroid_CutawayWedge",
+      "type": "MESH",
+      "parent": "Choroid",
+      "extras": {
+        "restore_scale": 1.0,
+        "default_hidden_for_cutaway": true
+      }
+    },
+    {
+      "name": "Choroid_Main",
+      "type": "MESH",
+      "parent": "Choroid",
+      "extras": {
+        "restore_scale": 1.0
+      }
+    },
+    {
+      "name": "CiliaryBody",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "Cornea",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "DrugFieldRuntime",
+      "type": "EMPTY",
+      "parent": "Simulation",
+      "extras": {
+        "role": "empty anchor; website must supply PDE concentration field"
+      }
+    },
+    {
+      "name": "EyeModel",
+      "type": "EMPTY",
+      "parent": null,
+      "extras": {
+        "units": "meters",
+        "optical_axis": "local +Z anterior; -Z posterior",
+        "status": "Illustrative parametric anatomy; not patient-specific or clinically validated"
+      }
+    },
+    {
+      "name": "Fovea",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "InjectionMarker",
+      "type": "MESH",
+      "parent": "Simulation",
+      "extras": {
+        "rho": 0.25,
+        "q": 0,
+        "role": "simulation marker, not anatomy"
+      }
+    },
+    {
+      "name": "Iris",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "IrisRadial_000",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "IrisRadial_001",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "IrisRadial_002",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "IrisRadial_003",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "IrisRadial_004",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "IrisRadial_005",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "IrisRadial_006",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "IrisRadial_007",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "IrisRadial_008",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "IrisRadial_009",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "IrisRadial_010",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "IrisRadial_011",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "IrisRadial_012",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "IrisRadial_013",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "IrisRadial_014",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "IrisRadial_015",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "IrisRadial_016",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "IrisRadial_017",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "IrisRadial_018",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "IrisRadial_019",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "IrisRadial_020",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "IrisRadial_021",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "IrisRadial_022",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "IrisRadial_023",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "IrisRadial_024",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "IrisRadial_025",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "IrisRadial_026",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "IrisRadial_027",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "IrisRadial_028",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "IrisRadial_029",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "IrisRadial_030",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "IrisRadial_031",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "IrisRadial_032",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "IrisRadial_033",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "IrisRadial_034",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "IrisRadial_035",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "IrisRadial_036",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "IrisRadial_037",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "IrisRadial_038",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "IrisRadial_039",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "IrisRadial_040",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "IrisRadial_041",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "IrisRadial_042",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "IrisRadial_043",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "IrisRadial_044",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "IrisRadial_045",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "IrisRadial_046",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "IrisRadial_047",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "IrisRadial_048",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "IrisRadial_049",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "IrisRadial_050",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "IrisRadial_051",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "IrisRadial_052",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "IrisRadial_053",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "IrisRadial_054",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "IrisRadial_055",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "IrisRadial_056",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "IrisRadial_057",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "IrisRadial_058",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "IrisRadial_059",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "IrisRadial_060",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "IrisRadial_061",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "IrisRadial_062",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "IrisRadial_063",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "IrisRadial_064",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "IrisRadial_065",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "IrisRadial_066",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "IrisRadial_067",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "IrisRadial_068",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "IrisRadial_069",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "IrisRadial_070",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "IrisRadial_071",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "IrisRadial_072",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "IrisRadial_073",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "IrisRadial_074",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "IrisRadial_075",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "IrisRadial_076",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "IrisRadial_077",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "IrisRadial_078",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "IrisRadial_079",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "IrisRadial_080",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "IrisRadial_081",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "IrisRadial_082",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "IrisRadial_083",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "IrisRadial_084",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "IrisRadial_085",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "IrisRadial_086",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "IrisRadial_087",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "IrisRadial_088",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "IrisRadial_089",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "IrisRadial_090",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "IrisRadial_091",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "IrisRadial_092",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "IrisRadial_093",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "IrisRadial_094",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "IrisRadial_095",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "IrisRadial_096",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "IrisRadial_097",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "IrisRadial_098",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "IrisRadial_099",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "Lens",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "Macula",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "MacularMeasurementProxy",
+      "type": "MESH",
+      "parent": "Simulation",
+      "extras": {
+        "role": "methodology posterior-axis patch; NOT anatomical macula boundary",
+        "restore_scale": 1.0
+      }
+    },
+    {
+      "name": "OpticDisc",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "OpticNerve",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "Retina",
+      "type": "EMPTY",
+      "parent": "Anatomy",
+      "extras": {
+        "role": "anatomy",
+        "illustrative_nominal_thickness_mm": 0.2
+      }
+    },
+    {
+      "name": "Retina_CutawayWedge",
+      "type": "MESH",
+      "parent": "Retina",
+      "extras": {
+        "restore_scale": 1.0,
+        "default_hidden_for_cutaway": true
+      }
+    },
+    {
+      "name": "Retina_Main",
+      "type": "MESH",
+      "parent": "Retina",
+      "extras": {
+        "restore_scale": 1.0
+      }
+    },
+    {
+      "name": "RetinalVessels",
+      "type": "EMPTY",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "Sclera",
+      "type": "EMPTY",
+      "parent": "Anatomy",
+      "extras": {
+        "role": "anatomy",
+        "illustrative_nominal_thickness_mm": 0.65
+      }
+    },
+    {
+      "name": "Sclera_CutawayWedge",
+      "type": "MESH",
+      "parent": "Sclera",
+      "extras": {
+        "restore_scale": 1.0,
+        "default_hidden_for_cutaway": true
+      }
+    },
+    {
+      "name": "Sclera_Main",
+      "type": "MESH",
+      "parent": "Sclera",
+      "extras": {
+        "restore_scale": 1.0
+      }
+    },
+    {
+      "name": "Simulation",
+      "type": "EMPTY",
+      "parent": "EyeModel",
+      "extras": {}
+    },
+    {
+      "name": "Vein_arcade_-1_-1",
+      "type": "MESH",
+      "parent": "RetinalVessels",
+      "extras": {}
+    },
+    {
+      "name": "Vein_arcade_-1_1",
+      "type": "MESH",
+      "parent": "RetinalVessels",
+      "extras": {}
+    },
+    {
+      "name": "Vein_arcade_1_-1",
+      "type": "MESH",
+      "parent": "RetinalVessels",
+      "extras": {}
+    },
+    {
+      "name": "Vein_arcade_1_1",
+      "type": "MESH",
+      "parent": "RetinalVessels",
+      "extras": {}
+    },
+    {
+      "name": "Vein_branch_-1_-1_0.35",
+      "type": "MESH",
+      "parent": "RetinalVessels",
+      "extras": {}
+    },
+    {
+      "name": "Vein_branch_-1_-1_0.58",
+      "type": "MESH",
+      "parent": "RetinalVessels",
+      "extras": {}
+    },
+    {
+      "name": "Vein_branch_-1_-1_0.76",
+      "type": "MESH",
+      "parent": "RetinalVessels",
+      "extras": {}
+    },
+    {
+      "name": "Vein_branch_-1_1_0.35",
+      "type": "MESH",
+      "parent": "RetinalVessels",
+      "extras": {}
+    },
+    {
+      "name": "Vein_branch_-1_1_0.58",
+      "type": "MESH",
+      "parent": "RetinalVessels",
+      "extras": {}
+    },
+    {
+      "name": "Vein_branch_-1_1_0.76",
+      "type": "MESH",
+      "parent": "RetinalVessels",
+      "extras": {}
+    },
+    {
+      "name": "Vein_branch_1_-1_0.35",
+      "type": "MESH",
+      "parent": "RetinalVessels",
+      "extras": {}
+    },
+    {
+      "name": "Vein_branch_1_-1_0.58",
+      "type": "MESH",
+      "parent": "RetinalVessels",
+      "extras": {}
+    },
+    {
+      "name": "Vein_branch_1_-1_0.76",
+      "type": "MESH",
+      "parent": "RetinalVessels",
+      "extras": {}
+    },
+    {
+      "name": "Vein_branch_1_1_0.35",
+      "type": "MESH",
+      "parent": "RetinalVessels",
+      "extras": {}
+    },
+    {
+      "name": "Vein_branch_1_1_0.58",
+      "type": "MESH",
+      "parent": "RetinalVessels",
+      "extras": {}
+    },
+    {
+      "name": "VitreousDomain",
+      "type": "MESH",
+      "parent": "Simulation",
+      "extras": {
+        "role": "closed full-spheroid PDE proxy, not lens-subtracted anatomical cavity",
+        "a_mm": 8.89,
+        "b_mm": 11.275,
+        "source": "Lamirande Table 1; full spheroid adaptation from methodology"
+      }
+    },
+    {
+      "name": "Zonule_00",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "Zonule_01",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "Zonule_02",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "Zonule_03",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "Zonule_04",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "Zonule_05",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "Zonule_06",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "Zonule_07",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "Zonule_08",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "Zonule_09",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "Zonule_10",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "Zonule_11",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "Zonule_12",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "Zonule_13",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "Zonule_14",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "Zonule_15",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "Zonule_16",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "Zonule_17",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "Zonule_18",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "Zonule_19",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "Zonule_20",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "Zonule_21",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "Zonule_22",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "Zonule_23",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "Zonule_24",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "Zonule_25",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "Zonule_26",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "Zonule_27",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "Zonule_28",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "Zonule_29",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "Zonule_30",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "Zonule_31",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "Zonule_32",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "Zonule_33",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "Zonule_34",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "Zonule_35",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "Zonule_36",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "Zonule_37",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "Zonule_38",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "Zonule_39",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "Zonule_40",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "Zonule_41",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "Zonule_42",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "Zonule_43",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "Zonule_44",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "Zonule_45",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "Zonule_46",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "Zonule_47",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "Zonule_48",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "Zonule_49",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "Zonule_50",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "Zonule_51",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "Zonule_52",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "Zonule_53",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "Zonule_54",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "Zonule_55",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "Zonule_56",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "Zonule_57",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "Zonule_58",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "Zonule_59",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "Zonule_60",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "Zonule_61",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "Zonule_62",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    },
+    {
+      "name": "Zonule_63",
+      "type": "MESH",
+      "parent": "Anatomy",
+      "extras": {}
+    }
+  ]
+}

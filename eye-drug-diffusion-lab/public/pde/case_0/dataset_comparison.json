@@ -1,0 +1,51 @@
+{
+  "case_id": 0,
+  "csv_decimal_precision": "8 significant digits in supplied notebook export",
+  "case_matching": "Explicit case_id in CSV and NPZ; no row-position assumption",
+  "source_files_modified": false,
+  "comparisons": {
+    "T": {
+      "new": 86.72484993409593,
+      "stored": 86.72485,
+      "absolute_error": 6.590407508610951e-08,
+      "tolerance": 0.0001934497,
+      "pass": true
+    },
+    "t_half": {
+      "new": 6.875563394285397,
+      "stored": 6.8755634,
+      "absolute_error": 5.7146030130184045e-09,
+      "tolerance": 3.37511268e-05,
+      "pass": true
+    },
+    "t_entry": {
+      "new": 0.37923345862112884,
+      "stored": 0.37923346,
+      "absolute_error": 1.3788711838991219e-09,
+      "tolerance": 2.0758466920000002e-05,
+      "pass": true
+    },
+    "t_exit": {
+      "new": 87.10408339271706,
+      "stored": 87.104084,
+      "absolute_error": 6.07282942155507e-07,
+      "tolerance": 0.000194208168,
+      "pass": true
+    },
+    "C_mac_ug_per_mL": {
+      "overlapping_samples": 241,
+      "unavailable_samples": 720,
+      "max_absolute_error": 2.1257586695355712e-06,
+      "comparison": "abs(error) <= 1e-6 + 2e-5*abs(stored), allowing Float32 and CSV input rounding",
+      "pass": true
+    },
+    "M_ug": {
+      "overlapping_samples": 241,
+      "unavailable_samples": 720,
+      "max_absolute_error": 1.5172753364822711e-05,
+      "comparison": "abs(error) <= 1e-6 + 2e-5*abs(stored), allowing Float32 and CSV input rounding",
+      "pass": true
+    }
+  },
+  "all_available_checks_pass": true
+}

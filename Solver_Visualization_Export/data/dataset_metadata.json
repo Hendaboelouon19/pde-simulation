@@ -1,0 +1,90 @@
+{
+  "description": "Synthetic exposure dataset: one fixed 500 ug ranibizumab injection, axisymmetric diffusion PDE with Robin exits.",
+  "target": "T_days = total time the macular-proxy average concentration is >= C_ref (0.12 ug/mL)",
+  "inputs": [
+    "a",
+    "D",
+    "P_ant",
+    "P_post",
+    "rho",
+    "q"
+  ],
+  "ranges": {
+    "a": {
+      "lo": 8.16,
+      "hi": 10.7,
+      "scale": "uniform"
+    },
+    "D": {
+      "lo": 4.6224,
+      "hi": 13.8672,
+      "scale": "log"
+    },
+    "P_ant": {
+      "lo": 10.7136,
+      "hi": 33.8688,
+      "scale": "log"
+    },
+    "P_post": {
+      "lo": 0.108,
+      "hi": 0.210816,
+      "scale": "log"
+    },
+    "rho": {
+      "lo": 0.1,
+      "hi": 0.45,
+      "scale": "uniform"
+    },
+    "q": {
+      "lo": -0.4,
+      "hi": 0.4,
+      "scale": "uniform"
+    }
+  },
+  "baseline": {
+    "a": 8.89,
+    "D": 9.2448,
+    "P_ant": 16.5024,
+    "P_post": 0.156384,
+    "rho": 0.25,
+    "q": 0.0
+  },
+  "fixed": {
+    "b": 11.275,
+    "R_L": 4.695,
+    "alpha": 0.8,
+    "M0": 500.0,
+    "sigma": 0.5,
+    "r_mac": 1.5,
+    "C_ref": 0.12
+  },
+  "design": {
+    "sampler": "scipy.stats.qmc.LatinHypercube(d=6, scramble=True)",
+    "seed": 42,
+    "n_cases": 1000,
+    "n_complete": 1000,
+    "log_uniform": [
+      "D",
+      "P_ant",
+      "P_post"
+    ]
+  },
+  "numerics": {
+    "mesh_h_mm": 0.2,
+    "dt_day": 0.025,
+    "scheme": "axisymmetric P1 FEM, consistent mass, backward Euler, sparse LU",
+    "horizon": "120-day blocks to max 480 d; stop when max C < C_ref/1000; otherwise censored"
+  },
+  "curves": {
+    "file": "exposure_curves.npz",
+    "dt_days": 0.5,
+    "note": "NaN after the run ended; rows follow case_id"
+  },
+  "software": {
+    "python": "3.13.18",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "pandas": "3.0.5",
+    "platform": "Linux-6.18.44-fc-v880-x86_64-with-glibc2.39"
+  }
+}
